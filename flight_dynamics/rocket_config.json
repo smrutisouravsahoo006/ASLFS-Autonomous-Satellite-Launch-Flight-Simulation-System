@@ -1,0 +1,29 @@
+{
+  "name": "GSLV-MkIII",
+  "mass": {
+    "dry": 25000,
+    "propellant": 200000,
+    "payload": 4000
+  },
+  "inertia": [
+    [2000000.0, 0.0, 0.0],
+    [0.0, 2000000.0, 0.0],
+    [0.0, 0.0, 50000.0]
+  ],
+  "geometry": {
+    "length": 43.0,
+    "diameter": 4.0
+  },
+  "propulsion": {
+    "thrust": 5000000.0,
+    "specific_impulse": 270.0,
+    "burn_time": 120.0,
+    "gimbal_angle": 6.0
+  },
+  "aerodynamics": {
+    "drag_coefficient": 0.3,
+    "lift_slope": 3.5,
+    "moment_slope": -8.0,
+    "cp_offset": 30.0
+  }
+}

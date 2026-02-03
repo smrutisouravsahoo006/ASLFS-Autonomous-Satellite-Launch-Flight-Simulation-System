@@ -1,0 +1,13 @@
+{
+  "base_model": "LLM_engine/base_model",
+  "model": "Qwen2.5-1.5B",
+  "epochs": 2,
+  "batch_size": 5,
+  "learning_rate": "7e-5",
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "quantization": "4bit NF4"
+  }
+}

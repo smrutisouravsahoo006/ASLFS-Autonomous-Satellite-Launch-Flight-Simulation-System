@@ -1,0 +1,10 @@
+{
+    "python.analysis.extraPaths": [
+        "./filght_dynamics",
+        "./sensors",
+        "./LLM_engine/inference",
+        "./visulization",
+        "./signal_processing",
+        "./flight_dynamics"
+    ]
+}
